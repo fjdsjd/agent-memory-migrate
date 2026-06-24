@@ -23,7 +23,7 @@
 
 ### 从源码运行
 ```bash
-git clone https://github.com/<your-username>/agent-memory-migrate.git
+git clone https://github.com/fjdsjd/agent-memory-migrate.git
 cd agent-memory-migrate
 # 无需 pip install — 仅使用标准库
 python migrate.py --help

@@ -23,7 +23,7 @@ Download `agent-memory-migrate.exe` from the [releases page](../../releases) and
 
 ### From source
 ```bash
-git clone https://github.com/<your-username>/agent-memory-migrate.git
+git clone https://github.com/fjdsjd/agent-memory-migrate.git
 cd agent-memory-migrate
 # No pip install needed — stdlib only
 python migrate.py --help
